@@ -1,3 +1,0 @@
-# tabula
-
-Exported from Pagesmith

@@ -1,0 +1,48 @@
+---
+import { SITE } from '@/config/site';
+
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="bg-white py-24 px-6 border-t border-zinc-100" data-ps="src/components/Footer.astro:ikmf32">
+  <div class="max-w-7xl mx-auto" data-ps="src/components/Footer.astro:p4vf87">
+    <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-20" data-ps="src/components/Footer.astro:p4vf88">
+      
+      <div class="max-w-xs" data-ps="src/components/Footer.astro:p4vf89">
+        <h2 class="text-xl font-light tracking-[0.3em] text-zinc-950 mb-6" data-ps="src/components/Footer.astro:f0091g">{SITE.name}</h2>
+        <p class="text-sm text-zinc-600 leading-loose" data-ps="src/components/Footer.astro:euok">
+          A design philosophy rooted in the discipline of reduction and the beauty of the intentional void.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-16 md:gap-24" data-ps="src/components/Footer.astro:p4vf8a">
+        <div data-ps="src/components/Footer.astro:col1">
+          <h2 class="text-[10px] uppercase tracking-[0.2em] text-zinc-950 font-medium mb-6" data-ps="src/components/Footer.astro:f0091f">Navigation</h2>
+          <ul class="list-none p-0 m-0 flex flex-col gap-4">
+            <li data-ps="src/components/Footer.astro:li1"><a href="/#manifesto" class="text-sm text-zinc-600 hover:text-zinc-950 transition-colors" data-ps="src/components/Footer.astro:a1">Manifesto</a></li>
+            <li data-ps="src/components/Footer.astro:li2"><a href="/#works" class="text-sm text-zinc-600 hover:text-zinc-950 transition-colors" data-ps="src/components/Footer.astro:a2">Works</a></li>
+            <li data-ps="src/components/Footer.astro:li3"><a href="/#contact" class="text-sm text-zinc-600 hover:text-zinc-950 transition-colors" data-ps="src/components/Footer.astro:a3">Contact</a></li>
+          </ul>
+        </div>
+        <div data-ps="src/components/Footer.astro:col2">
+          <h2 class="text-[10px] uppercase tracking-[0.2em] text-zinc-950 font-medium mb-6" data-ps="src/components/Footer.astro:f0091h">Follow</h2>
+          <ul class="list-none p-0 m-0 flex flex-col gap-4">
+            <li data-ps="src/components/Footer.astro:li4"><a href={SITE.socials.instagram} class="text-sm text-zinc-600 hover:text-zinc-950 transition-colors" data-ps="src/components/Footer.astro:a4">Instagram</a></li>
+            <li data-ps="src/components/Footer.astro:li5"><a href={SITE.socials.twitter} class="text-sm text-zinc-600 hover:text-zinc-950 transition-colors" data-ps="src/components/Footer.astro:a5">X / Twitter</a></li>
+            <li data-ps="src/components/Footer.astro:li6"><a href={SITE.socials.linkedin} class="text-sm text-zinc-600 hover:text-zinc-950 transition-colors" data-ps="src/components/Footer.astro:a6">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6 pt-12 border-t border-zinc-100" data-ps="src/components/Footer.astro:p4vf8b">
+      <p class="text-[11px] uppercase tracking-widest text-zinc-600" data-ps="src/components/Footer.astro:euol">
+        &copy; {currentYear} {SITE.name}. All Rights Reserved.
+      </p>
+      <div class="flex gap-8" data-ps="src/components/Footer.astro:div-extra">
+        <a href="#" class="text-[10px] uppercase tracking-widest text-zinc-600 hover:text-zinc-950 transition-colors" data-ps="src/components/Footer.astro:a-extra1">Privacy</a>
+        <a href="#" class="text-[10px] uppercase tracking-widest text-zinc-600 hover:text-zinc-950 transition-colors" data-ps="src/components/Footer.astro:a-extra2">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>

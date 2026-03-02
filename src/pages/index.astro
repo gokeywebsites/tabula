@@ -1,0 +1,26 @@
+---
+import { SITE } from '@/config/site';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/home/Hero.astro';
+import Manifesto from '@/components/home/Manifesto.astro';
+import Works from '@/components/home/Works.astro';
+import Contact from '@/components/home/Contact.astro';
+---
+
+<BaseLayout
+  title={SITE.title}
+  description={SITE.description}
+  type="website"
+  jsonLd={{
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: SITE.name,
+    url: new URL(Astro.url.pathname, SITE.url).toString(),
+    sameAs: Object.values(SITE.socials),
+  }}
+>
+  <Hero />
+  <Manifesto />
+  <Works />
+  <Contact />
+</BaseLayout>
